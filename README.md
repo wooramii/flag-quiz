@@ -13,6 +13,7 @@ style.css    디자인
 data.js      나라·수도·대륙 데이터
 logic.js     문제 생성·랭킹·모드 규칙
 app.js       화면 렌더링과 게임 진행
+fireworks.gif 결과 화면 폭죽 이미지
 tests/       로직 테스트
 ```
 
